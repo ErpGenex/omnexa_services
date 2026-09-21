@@ -3,14 +3,14 @@ Accounts Payable,الذمم الدائنة
 Accounts Receivable,الذمم المدينة
 Actions,إجراءات
 Active,نشط
-Activities,بند واجهة
-Activity Date,النشاط التاريخ
-Activity Date-Time,بند واجهة
+Activities,أنشطة
+Activity Date,تاريخ النشاط
+Activity Date-Time,النشاط التاريخ الوقت
 Activity Reference,النشاط المرجع
-Activity Type,النشاط النوع
-Admin,بند واجهة
+Activity Type,نوع النشاط
+Admin,المسؤول
 Administrator,المسؤول
-Advanced,بند واجهة
+Advanced,Advanced
 Agriculture,الزراعة
 AI & Intelligence,الذكاء الاصطناعي والتحليلات
 All,الكل
@@ -20,37 +20,38 @@ ALM,إدارة الأصول والخصوم
 Amount,المبلغ
 Analytics Dashboard,لوحة التحليلات
 API,واجهة API
-Apply Only When SLA Breached,SLA — بند واجهة
+Apply Only When SLA Breached,Apply Only When SLA Breached
+APPROVED,معتمد
 Asset Insurance,تأمين الأصول
-Assign To (User),بند واجهة
-Assigned,بند واجهة
+Assign To (User),تعيين إلى (مستخدم)
+Assigned,مُسند
 Assigned To,مُسند إلى
-Assigned To is mandatory before resolving/closing a ticket.,بند واجهة
-Assigned To is mandatory when ticket is assigned or in progress.,بند واجهة
+Assigned To is mandatory before resolving/closing a ticket.,Assigned To is mandatory before resolving/closing a ticket.
+Assigned To is mandatory when ticket is assigned or in progress.,Assigned To is mandatory when ticket is assigned or in progress.
 Assigned To Me,المُسند إليّ
-At least one timesheet entry is required.,بند واجهة
+At least one timesheet entry is required.,At least one timesheet entry is required.
 Attachments,المرفقات
 Audit,التدقيق
-Auto Assign,بند واجهة
-Auto Bill,بند واجهة
-Avg CSAT,بند واجهة
+Auto Assign,آلي تعيين
+Auto Bill,Auto Bill
+Avg CSAT,Avg CSAT
 Balance Sheet,الميزانية العمومية
 Bank Unmatched Statement Lines,بنود كشف بنك غير مطابقة
-Beginner,بند واجهة
-Billed,بند واجهة
+Beginner,Beginner
+Billed,Billed
 Billing,الفوترة
 Billing & collections,الفوترة والتحصيل
-Billing Cycle,بند واجهة
+Billing Cycle,دورة الفوترة
 Billing Item,الفوترة الصنف
 Billing Rate,الفوترة السعر
 Bookings & registration,الحجوزات والتسجيل
 BOQ,جدول الكميات
 Branch,الفرع
-Branch belongs to another company.,بند واجهة
-Breached,بند واجهة
+Branch belongs to another company.,Branch belongs to another company.
+Breached,Breached
 Budget & cost control,الميزانية وضبط التكلفة
 Buy,المشتريات
-Call,بند واجهة
+Call,Call
 CAM & recoveries,المصاريف المشتركة والاستردادات
 CAM Budget,ميزانية المصاريف المشتركة
 Campaign ROI,عائد الحملة
@@ -67,7 +68,7 @@ Closed,مغلق
 Commission Accrual,استحقاق العمولات
 Commission Schedule,جدول العمولات
 Company,الشركة
-Company is required.,الشركة is مطلوب.
+Company is required.,الشركة مطلوب
 Completed,مكتمل
 Compliance %,امتثال %
 Compliance checks complete,اكتملت فحوصات الامتثال
@@ -79,18 +80,18 @@ Compliance Reports,تقارير الامتثال
 Construction,المقاولات
 Construction & Engineering,المقاولات والهندسة
 Consumer Finance,التمويل الاستهلاكي
-Contract,بند واجهة
-Contract Owner,بند واجهة
-Contract Start Date is mandatory.,بند واجهة
-Contractor,بند واجهة
+Contract,عقد
+Contract Owner,عقد المالك
+Contract Start Date is mandatory.,Contract Start Date is mandatory.
+Contractor,مقاول
 Core ERP,ERP الأساسي
 Cost Center,مركز التكلفة
 Country,الدولة
 Create,إنشاء
-Create or review your first **Service Definition** record from this workspace.,أنشئ أو راجع أول سجل **بند واجهة** من مساحة العمل هذه.
-Create or review your first **Service Resource** record from this workspace.,أنشئ أو راجع أول سجل **بند واجهة** من مساحة العمل هذه.
-Create or review your first **Service Skill** record from this workspace.,أنشئ أو راجع أول سجل **بند واجهة** من مساحة العمل هذه.
-Create or review your first **Service SLA Policy** record from this workspace.,أنشئ أو راجع أول سجل **SLA — بند واجهة** من مساحة العمل هذه.
+Create or review your first **Service Definition** record from this workspace.,أنشئ أو راجع أول سجل **خدمة تعريف** من مساحة العمل هذه.
+Create or review your first **Service Resource** record from this workspace.,أنشئ أو راجع أول سجل **خدمة مورد** من مساحة العمل هذه.
+Create or review your first **Service Skill** record from this workspace.,أنشئ أو راجع أول سجل **خدمة مهارة** من مساحة العمل هذه.
+Create or review your first **Service SLA Policy** record from this workspace.,أنشئ أو راجع أول سجل **خدمة SLA سياسة** من مساحة العمل هذه.
 Create or review your first **User Branch Access** record from this workspace.,أنشئ أو راجع أول سجل **مستخدم الفرع الوصول** من مساحة العمل هذه.
 Created On,تاريخ الإنشاء
 Credit Engine,محرك الائتمان
@@ -103,14 +104,14 @@ Custom Documents,المستندات المخصصة
 Customer,العميل
 Customer Portal,العميل بوابة
 Customer Profile,العميل الملف الشخصي
-Customer Profile is mandatory.,بند واجهة
-Customer Profile is missing Linked Accounting Customer.,بند واجهة
-Customer Satisfaction (CSAT),بند واجهة
+Customer Profile is mandatory.,Customer Profile is mandatory.
+Customer Profile is missing Linked Accounting Customer.,العميل الملف الشخصي هو مفقود مرتبط المحاسبة العميل.
+Customer Satisfaction (CSAT),Customer Satisfaction (CSAT)
 Dashboard,لوحة معلومات
 Default Rate,السعر الافتراضي
-Default Skill,بند واجهة
+Default Skill,افتراضي مهارة
 Delete,حذف
-Delivery Type,بند واجهة
+Delivery Type,نوع تسليم
 Description,الوصف
 Design & quantities (BOQ),التصميم والكميات (جدول الكميات)
 Desk,المكتب
@@ -121,6 +122,7 @@ Development Project Register,سجل مشاريع التطوير
 Development project register,سجل مشاريع التطوير
 Digital Channel,رقمي قناة
 Documents & Integration,المستندات والتكامل
+DRAFT,مسودة
 Draft,مسودة
 Due Date,تاريخ الاستحقاق
 E-Invoice,الفاتورة الإلكترونية
@@ -128,47 +130,50 @@ Edit,تعديل
 Education,التعليم
 Email,البريد الإلكتروني
 Employee,الموظف
-End Date,النهاية التاريخ
-End Date cannot be before Start Date.,بند واجهة
+End Date,تاريخ النهاية
+End Date cannot be before Start Date.,النهاية التاريخ لا يمكن يكون قبل بدء التاريخ.
 Engineering Consulting,الاستشارات الهندسية
-Entries,بند واجهة
+Entries,قيود
 Erpgenex Property Mgmt,إدارة العقارات
 Erpgenex Realestate Dev,التطوير العقاري
 Erpgenex Realestate Sales,التسويق العقاري
 ERPGENEX — Core ERP,ERPGENEX — ERP الأساسي
 ERPGENEX — Dashboard,ERPGENEX — لوحة المعلومات
-Escalated,بند واجهة
-Escalation Role,بند واجهة
+Escalated,Escalated
+Escalation Role,Escalation Role
 Escalation Rule,قاعدة تصعيد الإيجار
 Event,حدث
 Executive Dashboard,لوحة المدير التنفيذية
-Expert,بند واجهة
+Expert,Expert
 Expired,منتهي
 Explore this workspace,استكشف مساحة العمل
-External Vendor,بند واجهة
+External Vendor,خارجي مورد
 Factoring,التخصيم
 Field PWA,تطبيق الميدان
 Filters,المرشحات
+Filters Applied,الفلاتر المطبقة
 Finance Control Exceptions,استثناءات الضوابط المالية
 Finance Control Violations,مخالفات الضوابط المالية
 Finance Controls,الضوابط المالية
-Finance Desk,بند واجهة
+Finance Desk,مالية المكتب
 Finance Engine,محرك التمويل
 Finance Group,المجموعة المالية
 Finance SoD Blocks,حظر فصل المهام (SoD)
 Finance Workcenter,مركز عمل المالية
-First Response On,بند واجهة
-First Response On is mandatory before resolving/closing a ticket.,بند واجهة
+First Response On,أول استجابة في
+First Response On is mandatory before resolving/closing a ticket.,First Response On is mandatory before resolving/closing a ticket.
 Fixed Assets,الأصول الثابتة
-Fixed Price,بند واجهة
+Fixed Price,ثابت السعر
 Form,نموذج
 Further,المزيد
 General Ledger,دفتر الأستاذ العام
-Get started with Service Definition,بند واجهة
-Get started with Service Resource,بند واجهة
-Get started with Service Skill,بند واجهة
-Get started with Service SLA Policy,SLA — بند واجهة
-Get started with User Branch Access,بند واجهة
+Generated at,أُنشئ في
+Generated by,أُنشئ بواسطة
+Get started with Service Definition,ابدأ بـ خدمة تعريف
+Get started with Service Resource,ابدأ بـ خدمة مورد
+Get started with Service Skill,ابدأ بـ خدمة مهارة
+Get started with Service SLA Policy,ابدأ بـ خدمة SLA سياسة
+Get started with User Branch Access,ابدأ بـ مستخدم الفرع الوصول
 GL Account,حساب GL
 Global Defaults,الإعدادات العامة
 Governance,الحوكمة
@@ -180,41 +185,41 @@ Healthcare,الرعاية الصحية
 Help,مساعدة
 High,مرتفع
 Home,الرئيسية
-Hours,بند واجهة
-Hours Spent,بند واجهة
+Hours,ساعات
+Hours Spent,Hours Spent
 HR,الموارد البشرية
-Hybrid,بند واجهة
+Hybrid,Hybrid
 IFRS 16 Liability,التزام الإيجار IFRS 16
 In Progress,قيد التنفيذ
 Industry Solutions,حلول القطاعات
 Insights,رؤى وتحليلات
-Intermediate,بند واجهة
+Intermediate,Intermediate
 Inventory & development context,المخزون وسياق التطوير
 Inventory KPI Dashboard,لوحة مؤشرات المخزون
 Inventory KPIs,مؤشرات المخزون
 Inventory Low Stock Items,أصناف منخفضة المخزون
 Inventory Reorder Needed,أصناف تحتاج إعادة طلب
 Inventory Stock Items,أصناف المخزون
-Invoice Reference,فاتورة المرجع
+Invoice Reference,الفاتورة المرجع
 Invoiced,مُفوتر
-Is Active,Is نشط
+Is Active,هو نشط
 Item,الصنف
 Journal Entry,قيد يومية
 Jump to the **Executive Dashboard** page.,انتقل إلى صفحة **لوحة المدير التنفيذية**.
-Jump to the **Service Portal** page.,انتقل إلى صفحة **بند واجهة**.
+Jump to the **Service Portal** page.,انتقل إلى صفحة **خدمة بوابة**.
 Land & project charter,الأرض وميثاق المشروع
 Land Parcel,قطعة أرض
 Language,اللغة
-Last Billed On,بند واجهة
+Last Billed On,Last Billed On
 Last Month,الشهر الماضي
 Last Week,الأسبوع الماضي
 Lead acquisition & qualification,اكتساب العملاء وتأهيلهم
 Leasing & occupancy (IFRS 16 / IPSAS rent),التأجير والإشغال (IFRS 16 / IPSAS)
 Leasing Finance,التمويل التأجيري
 Leasing Mandate,تفويض تأجير
-Leave empty to match any,بند واجهة
-Level,بند واجهة
-Line Reference,بند واجهة
+Leave empty to match any,إجازة فارغ إلى مطابقة أي
+Level,مستوى
+Line Reference,خط المرجع
 List,قائمة
 Login,تسجيل الدخول
 Logout,تسجيل الخروج
@@ -223,19 +228,19 @@ Maintenance — service requests,الصيانة — طلبات الخدمة
 Management Agreement,اتفاقية إدارة
 Manual,يدوي
 Manufacturing,التصنيع
-Max Open Tickets,بند واجهة
+Max Open Tickets,Max Open Tickets
 Medium,متوسط
-Meeting,بند واجهة
+Meeting,اجتماع
 Menu,القائمة
-Milestone,بند واجهة
-Milestone Reference,بند واجهة
-Milestones,بند واجهة
+Milestone,معلم
+Milestone Reference,معلم المرجع
+Milestones,Milestones
 Monthly,شهري
 Mortgage Finance,التمويل العقاري
 My work,عملي
 Name,الاسم
 New,جديد
-Next Billing Date,التالي الفوترة التاريخ
+Next Billing Date,تاريخ التالي الفوترة
 None,لا شيء
 Notes,ملاحظات
 Notifications,الإشعارات
@@ -247,28 +252,31 @@ Omnexa Purchase Settings,إعدادات مشتريات Omnexa
 Omnexa Sales Settings,إعدادات مبيعات Omnexa
 Omnexa Settings,إعدادات Omnexa
 Omnexa Stock Settings,إعدادات مخزون Omnexa
-One-time,بند واجهة
-One-time Service,بند واجهة
-Onsite,بند واجهة
+One-time,One-time
+One-time Service,One-time Service
+Onsite,Onsite
 Open,مفتوح
-Open Executive Dashboard,لوحة بند واجهة
+Open Executive Dashboard,لوحة فتح تنفيذي
 Open report Compliance Exceptions Dashboard,فتح تقرير لوحة استثناءات الامتثال
-Open Service Portal,بند واجهة
+Open Service Portal,فتح خدمة بوابة
 Operating Scenarios,سيناريوهات التشغيل
 Operational Risk,المخاطر التشغيلية
-Operations Desk,بند واجهة
+Operations Desk,عمليات المكتب
 Other,أخرى
-Over Time,بند واجهة
+Over Time,فوق الوقت
 Overdue,متأخر
 Overview,نظرة عامة
 Owner reporting & trust accounting,تقارير الملاك والحسابات الائتمانية
 Owner Statement,كشف حساب المالك
+Page,صفحة
 Payment Entry,سند قبض/صرف
 Payment Plan Item,بند خطة السداد
-Penalty %,بند واجهة
+Penalty %,Penalty %
+PENDING,قيد الانتظار
 Pending,قيد الانتظار
+PENDING_APPROVAL,قيد الموافقة
 Period,الفترة
-Period (YYYY-MM),بند واجهة
+Period (YYYY-MM),Period (YYYY-MM)
 Period End,الفترة النهاية
 Period Start,الفترة بدء
 Permit Milestone,معلم التصريح
@@ -287,19 +295,19 @@ PMC Rent Aging,أعمار الإيجارات
 PMC Rent Billing Register,سجل فوترة الإيجار
 PMC Rent Roll,سجل الإيجارات
 PMC Rental Contract Register,سجل عقود الإيجار
-Point in Time,بند واجهة
-Policy Name,سياسة الاسم
+Point in Time,نقطة في الوقت
+Policy Name,اسم سياسة
 Policy Reference,مرجع الوثيقة
 Portal,بوابة
 Portfolio & asset registry,المحفظة وسجل الأصول
-Posting Date,ترحيل التاريخ
-Pricing Model,بند واجهة
+Posting Date,تاريخ ترحيل
+Pricing Model,الأسعار نموذج
 Priority,الأولوية
-Priority Level,بند واجهة
+Priority Level,الأولوية مستوى
 Profile,الملف الشخصي
 Profit and Loss,الأرباح والخسائر
 Project EV,القيمة المكتسبة للمشروع
-Project-based Service,بند واجهة
+Project-based Service,Project-based Service
 Projects & Services,المشاريع والخدمات
 Projects PM,إدارة المشاريع
 Property,عقار
@@ -309,7 +317,7 @@ Property Sales Lead,عميل مبيعات عقارية
 Purchase Invoice,فاتورة شراء
 Purchase Register,سجل المشتريات
 Quarterly,ربع سنوي
-Rated tickets,بند واجهة
+Rated tickets,Rated tickets
 RE BOQ,جدول كميات التطوير
 RE Development,التطوير العقاري
 RE Handover Package,حزمة التسليم
@@ -321,10 +329,11 @@ RE Unit Inventory,مخزون وحدات التطوير
 RE unit inventory (sales),مخزون وحدات البيع
 RE Unit Inventory Overview,نظرة عامة على مخزون الوحدات
 Real Estate,العقارات
-Recognition Method (IFRS 15),IFRS — بند واجهة
-Recognized,بند واجهة
-Recurring Service (Subscription),بند واجهة
+Recognition Method (IFRS 15),تقدير طريقة (IFRS 15)
+Recognized,Recognized
+Recurring Service (Subscription),Recurring Service (Subscription)
 Refresh,تحديث
+REJECTED,مرفوض
 Reload,إعادة تحميل
 Remote,عن بُعد
 Rent Aging,أعمار الإيجارات
@@ -333,25 +342,25 @@ Rent Billing Run,تشغيل فوترة الإيجار
 Rent Roll,سجل الإيجارات
 Rental Contract,عقد إيجار
 Rental contract register,سجل عقود الإيجار
-Reopened Count,بند واجهة
+Reopened Count,Reopened Count
 Report,تقرير
-Required Skill,بند واجهة
+Required Skill,مطلوب مهارة
 Reservation register,سجل الحجوزات
 Reservations & unit holds,الحجوزات وحجز الوحدات
-Resolution Time (Hours),بند واجهة
+Resolution Time (Hours),Resolution Time (Hours)
 Resolved,محلول
 Resolved On,محلول في
-Resource Name,بند واجهة
-Resource Owner,بند واجهة
-Resource Type,بند واجهة
-Response Time (Hours),بند واجهة
+Resource Name,اسم مورد
+Resource Owner,مورد المالك
+Resource Type,نوع مورد
+Response Time (Hours),استجابة الوقت (ساعات)
 Restaurant,المطاعم
 "Return here for shortcuts, charts, and lists for **Audit & Compliance**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **التدقيق والامتثال**.
 "Return here for shortcuts, charts, and lists for **Core ERP**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **ERP الأساسي**.
 "Return here for shortcuts, charts, and lists for **Services**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **الخدمات**.
 Revenue,الإيراد
-Revenue Recognition (IFRS 15),IFRS — بند واجهة
-Revenue Schedule Rows,بند واجهة
+Revenue Recognition (IFRS 15),الإيراد تقدير (IFRS 15)
+Revenue Schedule Rows,الإيراد جدولة صفوف
 Rule Name,اسم القاعدة
 Sales Booking,حجز بيع
 Sales booking register,سجل حجوزات البيع
@@ -362,63 +371,63 @@ Sales Lead,عميل محتمل
 Sales Portal,بوابة المبيعات
 Sales Register,سجل المبيعات
 Save,حفظ
-Schedule End,الجدول النهاية
-Schedule Reference,الجدول المرجع
-Schedule Start,الجدول بدء
+Schedule End,جدولة النهاية
+Schedule Reference,جدولة المرجع
+Schedule Start,جدولة بدء
 Search or type a command,ابحث أو اكتب أمرًا
 Search or type a command ({0}),ابحث أو اكتب أمرًا ({0})
 Sell,المبيعات
-Service,بند واجهة
-Service Contract,بند واجهة
-Service Contract Milestone,بند واجهة
-Service Contract Register,سجل بند واجهة
-Service CSAT Summary,ملخص بند واجهة
-Service Definition,بند واجهة
-Service Definition Register,سجل بند واجهة
-Service Escalation Rule,بند واجهة
-Service Escalation Rule Register,سجل بند واجهة
-Service Invoice,بند واجهة
-Service Invoice Register,سجل بند واجهة
-Service Manager,بند واجهة
-Service Name,بند واجهة
-Service Resource,بند واجهة
-Service Resource Register,سجل بند واجهة
-Service Resource Skill,بند واجهة
-Service Revenue Schedule,بند واجهة
-Service Revenue Schedule Register,سجل بند واجهة
-Service Revenue Schedule Row,بند واجهة
-Service Revenue Summary,ملخص بند واجهة
-Service Skill,بند واجهة
-Service Skill Register,سجل بند واجهة
-Service SLA Policy,SLA — بند واجهة
-Service SLA Policy Register,سجل SLA — بند واجهة
-Service Ticket,بند واجهة
-Service Ticket Activity,بند واجهة
-Service Ticket Register,سجل بند واجهة
-Service Timesheet,بند واجهة
-Service Timesheet Entry,بند واجهة
-Service Timesheet Hours Summary,ملخص بند واجهة
-Service Timesheet Register,سجل بند واجهة
+Service,خدمة
+Service Contract,خدمة عقد
+Service Contract Milestone,خدمة عقد معلم
+Service Contract Register,سجل خدمة عقد
+Service CSAT Summary,Service CSAT Summary
+Service Definition,خدمة تعريف
+Service Definition Register,سجل خدمة تعريف
+Service Escalation Rule,Service Escalation Rule
+Service Escalation Rule Register,Service Escalation Rule Register
+Service Invoice,خدمة الفاتورة
+Service Invoice Register,سجل خدمة الفاتورة
+Service Manager,خدمة مدير
+Service Name,اسم خدمة
+Service Resource,خدمة مورد
+Service Resource Register,سجل خدمة مورد
+Service Resource Skill,خدمة مورد مهارة
+Service Revenue Schedule,خدمة الإيراد جدولة
+Service Revenue Schedule Register,سجل خدمة الإيراد جدولة
+Service Revenue Schedule Row,خدمة الإيراد جدولة صف
+Service Revenue Summary,ملخص خدمة الإيراد
+Service Skill,خدمة مهارة
+Service Skill Register,سجل خدمة مهارة
+Service SLA Policy,خدمة SLA سياسة
+Service SLA Policy Register,سجل خدمة SLA سياسة
+Service Ticket,Service Ticket
+Service Ticket Activity,Service Ticket Activity
+Service Ticket Register,Service Ticket Register
+Service Timesheet,Service Timesheet
+Service Timesheet Entry,Service Timesheet Entry
+Service Timesheet Hours Summary,Service Timesheet Hours Summary
+Service Timesheet Register,Service Timesheet Register
 Service Type,نوع الخدمة
 Services,الخدمات
 Services Workcenter,الخدمات مركز العمل
-Set Billing Item on Service Definition before billing.,بند واجهة
-Set Status,بند واجهة
+Set Billing Item on Service Definition before billing.,تعيين الفوترة الصنف في خدمة تعريف قبل فوترة.
+Set Status,حالة تعيين
 Settings,الإعدادات
 Shortcut,اختصار
-Skill,بند واجهة
-Skill Code,بند واجهة
-Skill Level,بند واجهة
-Skill Name,بند واجهة
-Skills,بند واجهة
-SLA Breach Risk %,SLA — بند واجهة
-SLA Breached,SLA — بند واجهة
+Skill,مهارة
+Skill Code,رمز مهارة
+Skill Level,مهارة مستوى
+Skill Name,اسم مهارة
+Skills,مهارات
+SLA Breach Risk %,SLA Breach Risk %
+SLA Breached,SLA Breached
 SLA Compliance,SLA امتثال
 SLA Policy,SLA سياسة
-SLA Policy is mandatory.,SLA — بند واجهة
-SLA Resolution Due,SLA — بند واجهة
-SLA Response Due,SLA — بند واجهة
-SLA-based Pricing,SLA — بند واجهة
+SLA Policy is mandatory.,SLA Policy is mandatory.
+SLA Resolution Due,SLA Resolution Due
+SLA Response Due,SLA استجابة مستحق
+SLA-based Pricing,SLA-based Pricing
 SME Microfinance,التمويل متناهي الصغر
 SME Retail Finance,تمويل المنشآت والتجزئة
 Start Date,تاريخ البدء
@@ -427,35 +436,36 @@ Stock,المخزون
 Subcontract,مقاول باطن
 Subject,الموضوع
 Submit,إرسال
-Subscription Pricing,بند واجهة
+Subscription Pricing,الاشتراك الأسعار
 Supplier,المورد
 Support Agent,مساندة وكيل
 Supporting Attachment,مرفق داعم
 System Manager,مدير النظام
 Task List,قائمة المهام
-Technician,بند واجهة
+Technician,فني
+Tenant (Customer),المستأجر (العميل)
 This Month,هذا الشهر
 This Week,هذا الأسبوع
-Ticket Backlog,بند واجهة
-Ticket Owner,بند واجهة
-Ticket-based Service,بند واجهة
-Tickets,بند واجهة
-Tiered Pricing,بند واجهة
-Time & Material,بند واجهة و بند واجهة
-Timesheet Owner,بند واجهة
-Timesheets,بند واجهة
+Ticket Backlog,Ticket Backlog
+Ticket Owner,Ticket Owner
+Ticket-based Service,Ticket-based Service
+Tickets,Tickets
+Tiered Pricing,Tiered Pricing
+Time & Material,الوقت و مادة
+Timesheet Owner,Timesheet Owner
+Timesheets,Timesheets
 Timezone,المنطقة الزمنية
 Today,اليوم
 ToDo,مهمة
 Total,الإجمالي
 Total Amount,المبلغ الإجمالي
-Total Hours,بند واجهة
-Total hours,بند واجهة
-Total hours must be greater than zero.,يجب أن بند واجهة بند واجهة.
+Total Hours,الإجمالي ساعات
+Total hours,الإجمالي ساعات
+Total hours must be greater than zero.,Total hours must be greater than zero.
 Tourism,السياحة
 Trading,التجارة
 Trading & Manufacturing,التجارة والتصنيع
-Travel,بند واجهة
+Travel,Travel
 Trial Balance,ميزان المراجعة
 Unit,وحدة
 Unit Inventory,مخزون الوحدات
@@ -466,13 +476,15 @@ Unit Reservation Register,سجل حجز الوحدات
 Update,تحديث
 User,مستخدم
 Vehicle Finance,تمويل المركبات
-Vendor,بند واجهة
+Vendor,مورد
+Verify,تحقق
 Warehouse,المستودع
-Within SLA,SLA — بند واجهة
+Within SLA,ضمن SLA
 Work,عمل
+Working paper — not a statutory audit opinion,ورقة عمل — ليست رأي تدقيق قانوني
 Workspace,مساحة العمل
 Workspaces,مساحات العمل
-Yearly,بند واجهة
+Yearly,Yearly
 Yesterday,أمس
 You are ready to work in Core ERP.,أنت جاهز للعمل في ERP الأساسي.
 ✅ Handover,✅ التسليم
