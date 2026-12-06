@@ -1,64 +1,112 @@
 {
-	"actions": [],
-	"allow_rename": 1,
-	"autoname": "field:skill_name",
-	"doctype": "DocType",
-	"engine": "InnoDB",
-	"field_order": [
-		"skill_name",
-		"skill_category",
-		"is_active",
-		"skill_code"
-	],
-	"fields": [
-		{
-			"fieldname": "skill_name",
-			"fieldtype": "Data",
-			"label": "Skill Name",
-			"reqd": 1,
-			"in_list_view": 1,
-			"unique": 1
-		},
-		{
-			"fieldname": "skill_category",
-			"fieldtype": "Data",
-			"label": "Category",
-			"in_list_view": 1
-		},
-		{
-			"fieldname": "is_active",
-			"fieldtype": "Check",
-			"label": "Is Active",
-			"default": "1"
-		},
-		{
-			"fieldname": "skill_code",
-			"fieldtype": "Data",
-			"label": "Skill Code"
-		}
-	],
-	"module": "Omnexa Services",
-	"name": "Service Skill",
-	"permissions": [
-		{
-			"role": "System Manager",
-			"read": 1,
-			"write": 1,
-			"create": 1,
-			"delete": 1,
-			"export": 1,
-			"report": 1,
-			"share": 1
-		},
-		{
-			"role": "Service Manager",
-			"read": 1,
-			"write": 1,
-			"create": 1,
-			"delete": 0,
-			"export": 1,
-			"report": 1
-		}
-	],
-	"track_changes": 1
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:skill_name",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "skill_name",
+  "skill_category",
+  "is_active",
+  "skill_code",
+  "attachments_section",
+  "supporting_attachment"
+ ],
+ "fields": [
+  {
+   "fieldname": "skill_name",
+   "fieldtype": "Data",
+   "label": "Skill Name",
+   "reqd": 1,
+   "in_list_view": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "skill_category",
+   "fieldtype": "Data",
+   "label": "Category",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": "1"
+  },
+  {
+   "fieldname": "skill_code",
+   "fieldtype": "Data",
+   "label": "Skill Code"
+  },
+  {
+   "fieldname": "attachments_section",
+   "fieldtype": "Section Break",
+   "label": "Attachments",
+   "reqd": 0,
+   "read_only": 0,
+   "hidden": 0,
+   "columns": 0,
+   "in_list_view": 0,
+   "in_standard_filter": 0,
+   "in_preview": 0,
+   "allow_in_quick_entry": 0,
+   "print_hide": 0,
+   "report_hide": 0,
+   "translatable": 0,
+   "length": 0,
+   "non_negative": 0,
+   "unique": 0,
+   "bold": 0,
+   "fetch_if_empty": 0,
+   "collapsible": 0,
+   "permlevel": 0
+  },
+  {
+   "fieldname": "supporting_attachment",
+   "fieldtype": "Attach",
+   "label": "Supporting Attachment",
+   "reqd": 0,
+   "read_only": 0,
+   "hidden": 0,
+   "columns": 0,
+   "in_list_view": 0,
+   "in_standard_filter": 0,
+   "in_preview": 0,
+   "allow_in_quick_entry": 0,
+   "print_hide": 0,
+   "report_hide": 0,
+   "translatable": 0,
+   "length": 0,
+   "non_negative": 0,
+   "unique": 0,
+   "bold": 0,
+   "fetch_if_empty": 0,
+   "collapsible": 0,
+   "permlevel": 0
+  }
+ ],
+ "module": "Omnexa Services",
+ "name": "Service Skill",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "report": 1,
+   "share": 1
+  },
+  {
+   "role": "Service Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0,
+   "export": 1,
+   "report": 1
+  }
+ ],
+ "track_changes": 1
 }
