@@ -7,7 +7,7 @@
  "doctype": "Workspace",
  "for_user": "",
  "hide_custom": 0,
- "icon": "support",
+ "icon": "tool",
  "idx": 0,
  "is_hidden": 0,
  "label": "Services",
@@ -15,7 +15,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udcca Dashboards",
+   "label": "📊 Dashboards",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -44,7 +44,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udccb Catalog",
+   "label": "📋 Catalog",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -83,7 +83,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83c\udfab Delivery",
+   "label": "🎫 Delivery",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -122,7 +122,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udcc8 Reports",
+   "label": "📈 Reports",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -164,7 +164,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udcb0 Finance",
+   "label": "💰 Finance",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -183,7 +183,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udccb Module operations",
+   "label": "📋 Module operations",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -232,7 +232,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udcc8 Module reports \u00b7 1",
+   "label": "📈 Module reports · 1",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -307,7 +307,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udcc8 Module reports \u00b7 2",
+   "label": "📈 Module reports · 2",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -382,7 +382,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udcb3 ERP masters \u00b7 1",
+   "label": "💳 ERP masters · 1",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -471,7 +471,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udcb3 ERP masters \u00b7 2",
+   "label": "💳 ERP masters · 2",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -550,7 +550,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udcc8 ERP reports \u00b7 1",
+   "label": "📈 ERP reports · 1",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -625,7 +625,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udcc8 ERP reports \u00b7 2",
+   "label": "📈 ERP reports · 2",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -649,11 +649,11 @@
  "name": "Services",
  "number_cards": [],
  "owner": "Administrator",
- "parent_page": "Projects & Services",
+ "parent_page": "",
  "public": 1,
  "quick_lists": [],
  "roles": [],
- "sequence_id": 51.0,
+ "sequence_id": 45.0,
  "shortcuts": [
   {
    "color": "Blue",
