@@ -13,12 +13,24 @@
  "documentation_url": "https://frappe.io/framework",
  "idx": 0,
  "is_complete": 0,
- "modified": "2026-09-07 14:08:42.064618",
+ "modified": "2026-12-06 15:30:25.050705",
  "modified_by": "Administrator",
  "module": "Omnexa Services",
  "name": "ERPGENEX \u2014 Services",
  "owner": "Administrator",
  "steps": [
+  {
+   "step": "ERPGENEX-WS-services-01-page-svc_executive_dashboard"
+  },
+  {
+   "step": "ERPGENEX-WS-services-02-page-service_portal"
+  },
+  {
+   "step": "ERPGENEX-WS-services-03-service_definition"
+  },
+  {
+   "step": "ERPGENEX-WS-services-04-service_sla_policy"
+  },
   {
    "step": "ERPGENEX-WS-services-home"
   }
