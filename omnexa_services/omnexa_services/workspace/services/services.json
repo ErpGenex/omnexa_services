@@ -1,6 +1,23 @@
 {
- "charts": [],
- "content": "[{\"id\":\"erpgenex-onboarding\",\"type\":\"onboarding\",\"data\":{\"onboarding_name\":\"ERPGENEX \\u2014 Services\",\"col\":12}},{\"id\":\"svc-title\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Services</b></span>\",\"col\":12}},{\"id\":\"svc-sec-0\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcca Dashboards</b></span>\",\"col\":12}},{\"id\":\"svc-lnk-0\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Executive Dashboard\",\"col\":4}},{\"id\":\"svc-lnk-1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Service Portal\",\"col\":4}},{\"id\":\"svc-sp-1\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"svc-sec-1\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udccb Catalog</b></span>\",\"col\":12}},{\"id\":\"svc-lnk-2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Service Definition\",\"col\":4}},{\"id\":\"svc-lnk-3\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"SLA Policy\",\"col\":4}},{\"id\":\"svc-lnk-4\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Contract\",\"col\":4}},{\"id\":\"svc-sp-2\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"svc-sec-2\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83c\\udfab Delivery</b></span>\",\"col\":12}},{\"id\":\"svc-lnk-5\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Ticket\",\"col\":4}},{\"id\":\"svc-lnk-6\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Timesheet\",\"col\":4}},{\"id\":\"svc-lnk-7\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Invoice\",\"col\":4}},{\"id\":\"svc-sp-3\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"svc-sec-3\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcc8 Reports</b></span>\",\"col\":12}},{\"id\":\"svc-lnk-8\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"SLA Compliance\",\"col\":4}},{\"id\":\"svc-lnk-9\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Ticket Backlog\",\"col\":4}},{\"id\":\"svc-lnk-10\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Revenue Summary\",\"col\":4}},{\"id\":\"svc-sp-4\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"svc-sec-4\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcb0 Finance</b></span>\",\"col\":12}},{\"id\":\"svc-lnk-11\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Journal Entry\",\"col\":4}},{\"id\":\"svc-sp-5\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"svc-sec-5\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udccb Module operations</b></span>\",\"col\":12}},{\"id\":\"svc-lnk-12\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Service Escalation Rule\",\"col\":4}},{\"id\":\"svc-lnk-13\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Service Resource\",\"col\":4}},{\"id\":\"svc-lnk-14\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Service Revenue Schedule\",\"col\":4}},{\"id\":\"svc-lnk-15\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Service Skill\",\"col\":4}},{\"id\":\"svc-sp-6\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"svc-sec-6\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcc8 Module reports \\u00b7 1</b></span>\",\"col\":12}},{\"id\":\"svc-lnk-16\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Service Contract Register\",\"col\":4}},{\"id\":\"svc-lnk-17\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Service CSAT Summary\",\"col\":4}},{\"id\":\"svc-lnk-18\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Service Definition Register\",\"col\":4}},{\"id\":\"svc-lnk-19\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Service Escalation Rule Register\",\"col\":4}},{\"id\":\"svc-lnk-20\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Service Invoice Register\",\"col\":4}},{\"id\":\"svc-lnk-21\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Service Resource Register\",\"col\":4}},{\"id\":\"svc-sp-7\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"svc-sec-7\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcc8 Module reports \\u00b7 2</b></span>\",\"col\":12}},{\"id\":\"svc-lnk-22\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Service Revenue Schedule Register\",\"col\":4}},{\"id\":\"svc-lnk-23\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Service Skill Register\",\"col\":4}},{\"id\":\"svc-lnk-24\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Service SLA Policy Register\",\"col\":4}},{\"id\":\"svc-lnk-25\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Service Ticket Register\",\"col\":4}},{\"id\":\"svc-lnk-26\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Service Timesheet Hours Summary\",\"col\":4}},{\"id\":\"svc-lnk-27\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Service Timesheet Register\",\"col\":4}},{\"id\":\"svc-sp-8\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"svc-sec-8\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcb3 ERP masters \\u00b7 1</b></span>\",\"col\":12}},{\"id\":\"svc-lnk-28\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Customer\",\"col\":4}},{\"id\":\"svc-lnk-29\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Supplier\",\"col\":4}},{\"id\":\"svc-lnk-30\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Item\",\"col\":4}},{\"id\":\"svc-lnk-31\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Sales Invoice\",\"col\":4}},{\"id\":\"svc-lnk-32\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Purchase Invoice\",\"col\":4}},{\"id\":\"svc-lnk-33\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Payment Entry\",\"col\":4}},{\"id\":\"svc-lnk-34\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"GL Account\",\"col\":4}},{\"id\":\"svc-lnk-35\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Cost Center\",\"col\":4}},{\"id\":\"svc-sp-9\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"svc-sec-9\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcb3 ERP masters \\u00b7 2</b></span>\",\"col\":12}},{\"id\":\"svc-lnk-36\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Company\",\"col\":4}},{\"id\":\"svc-lnk-37\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Branch\",\"col\":4}},{\"id\":\"svc-lnk-38\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Account Mapping Profile\",\"col\":4}},{\"id\":\"svc-lnk-39\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Account Mapping Template\",\"col\":4}},{\"id\":\"svc-lnk-40\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Bank Account\",\"col\":4}},{\"id\":\"svc-lnk-41\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Bank Reconciliation\",\"col\":4}},{\"id\":\"svc-lnk-42\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Bank Statement Import\",\"col\":4}},{\"id\":\"svc-sp-10\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"svc-sec-10\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcc8 ERP reports \\u00b7 1</b></span>\",\"col\":12}},{\"id\":\"svc-lnk-43\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"General Ledger\",\"col\":4}},{\"id\":\"svc-lnk-44\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Trial Balance\",\"col\":4}},{\"id\":\"svc-lnk-45\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Sales Register\",\"col\":4}},{\"id\":\"svc-lnk-46\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Purchase Register\",\"col\":4}},{\"id\":\"svc-lnk-47\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Profit and Loss\",\"col\":4}},{\"id\":\"svc-lnk-48\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Balance Sheet\",\"col\":4}},{\"id\":\"svc-sp-11\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"svc-sec-11\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>\\ud83d\\udcc8 ERP reports \\u00b7 2</b></span>\",\"col\":12}},{\"id\":\"svc-lnk-49\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Governance Overview\",\"col\":4}}]",
+ "charts": [
+  {
+   "chart_name": "Services \u00b7 Service Ticket Trend",
+   "label": "Services \u00b7 Service Ticket Trend"
+  },
+  {
+   "chart_name": "Services \u00b7 Service Timesheet Trend",
+   "label": "Services \u00b7 Service Timesheet Trend"
+  },
+  {
+   "chart_name": "Services \u00b7 Service Invoice Trend",
+   "label": "Services \u00b7 Service Invoice Trend"
+  },
+  {
+   "chart_name": "Services \u00b7 Service Ticket Vol",
+   "label": "Services \u00b7 Service Ticket Vol"
+  }
+ ],
+ "content": "[{\"id\": \"erpgenex-onboarding\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"ERPGENEX \\u2014 Services\", \"col\": 12}}, {\"id\": \"svc-title\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Services</b></span>\", \"col\": 12}}, {\"id\": \"svc-sec-0\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>\\ud83d\\udcca Dashboards</b></span>\", \"col\": 12}}, {\"id\": \"svc-lnk-0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Executive Dashboard\", \"col\": 4}}, {\"id\": \"svc-lnk-1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Service Portal\", \"col\": 4}}, {\"id\": \"svc-sp-1\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"svc-sec-1\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>\\ud83d\\udccb Catalog</b></span>\", \"col\": 12}}, {\"id\": \"svc-lnk-2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Service Definition\", \"col\": 4}}, {\"id\": \"svc-lnk-3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"SLA Policy\", \"col\": 4}}, {\"id\": \"svc-lnk-4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Contract\", \"col\": 4}}, {\"id\": \"svc-sp-2\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"svc-sec-2\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>\\ud83c\\udfab Delivery</b></span>\", \"col\": 12}}, {\"id\": \"svc-lnk-5\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Ticket\", \"col\": 4}}, {\"id\": \"svc-lnk-6\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Timesheet\", \"col\": 4}}, {\"id\": \"svc-lnk-7\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Invoice\", \"col\": 4}}, {\"id\": \"svc-sp-3\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"svc-sec-3\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>\\ud83d\\udcc8 Reports</b></span>\", \"col\": 12}}, {\"id\": \"svc-lnk-8\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"SLA Compliance\", \"col\": 4}}, {\"id\": \"svc-lnk-9\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Ticket Backlog\", \"col\": 4}}, {\"id\": \"svc-lnk-10\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Revenue Summary\", \"col\": 4}}, {\"id\": \"svc-sp-4\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"svc-sec-4\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>\\ud83d\\udcb0 Finance</b></span>\", \"col\": 12}}, {\"id\": \"svc-lnk-11\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Journal Entry\", \"col\": 4}}, {\"id\": \"svc-sp-5\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"svc-sec-5\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>\\ud83d\\udccb Module operations</b></span>\", \"col\": 12}}, {\"id\": \"svc-lnk-12\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Service Escalation Rule\", \"col\": 4}}, {\"id\": \"svc-lnk-13\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Service Resource\", \"col\": 4}}, {\"id\": \"svc-lnk-14\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Service Revenue Schedule\", \"col\": 4}}, {\"id\": \"svc-lnk-15\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Service Skill\", \"col\": 4}}, {\"id\": \"svc-sp-6\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"svc-sec-6\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>\\ud83d\\udcc8 Module reports \\u00b7 1</b></span>\", \"col\": 12}}, {\"id\": \"svc-lnk-16\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Service Contract Register\", \"col\": 4}}, {\"id\": \"svc-lnk-17\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Service CSAT Summary\", \"col\": 4}}, {\"id\": \"svc-lnk-18\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Service Definition Register\", \"col\": 4}}, {\"id\": \"svc-lnk-19\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Service Escalation Rule Register\", \"col\": 4}}, {\"id\": \"svc-lnk-20\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Service Invoice Register\", \"col\": 4}}, {\"id\": \"svc-lnk-21\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Service Resource Register\", \"col\": 4}}, {\"id\": \"svc-sp-7\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"svc-sec-7\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>\\ud83d\\udcc8 Module reports \\u00b7 2</b></span>\", \"col\": 12}}, {\"id\": \"svc-lnk-22\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Service Revenue Schedule Register\", \"col\": 4}}, {\"id\": \"svc-lnk-23\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Service Skill Register\", \"col\": 4}}, {\"id\": \"svc-lnk-24\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Service SLA Policy Register\", \"col\": 4}}, {\"id\": \"svc-lnk-25\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Service Ticket Register\", \"col\": 4}}, {\"id\": \"svc-lnk-26\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Service Timesheet Hours Summary\", \"col\": 4}}, {\"id\": \"svc-lnk-27\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Service Timesheet Register\", \"col\": 4}}, {\"id\": \"svc-kpi-sp\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"svc-kpi-h\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>\\ud83d\\udcca KPIs</b></span>\", \"col\": 12}}, {\"id\": \"svc-nc-0\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open tickets\", \"col\": 4}}, {\"id\": \"svc-nc-1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Tickets in progress\", \"col\": 4}}, {\"id\": \"svc-nc-2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Service timesheets\", \"col\": 4}}, {\"id\": \"svc-nc-3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Service invoices\", \"col\": 4}}, {\"id\": \"svc-nc-4\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Service contracts\", \"col\": 4}}, {\"id\": \"svc-nc-5\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Revenue schedules\", \"col\": 4}}, {\"id\": \"svc-nc-6\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Service Definition\", \"col\": 4}}, {\"id\": \"svc-nc-7\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Service Escalation Rule\", \"col\": 4}}, {\"id\": \"svc-nc-8\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Service Resource\", \"col\": 4}}, {\"id\": \"svc-nc-9\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Service Skill\", \"col\": 4}}, {\"id\": \"svc-nc-10\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Service SLA Policy\", \"col\": 4}}, {\"id\": \"svc-ch-sp\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"svc-ch-h\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>\\ud83d\\udcc8 Charts</b></span>\", \"col\": 12}}, {\"id\": \"svc-ch-0\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Services \\u00b7 Service Ticket Trend\", \"col\": 4}}, {\"id\": \"svc-ch-1\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Services \\u00b7 Service Timesheet Trend\", \"col\": 4}}, {\"id\": \"svc-ch-2\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Services \\u00b7 Service Invoice Trend\", \"col\": 4}}, {\"id\": \"svc-ch-3\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Services \\u00b7 Service Ticket Vol\", \"col\": 4}}]",
  "creation": "2026-09-21 22:39:04.856106",
  "custom_blocks": [],
  "docstatus": 0,
@@ -15,7 +32,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "📊 Dashboards",
+   "label": "\ud83d\udcca Dashboards",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -44,7 +61,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "📋 Catalog",
+   "label": "\ud83d\udccb Catalog",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -83,7 +100,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "🎫 Delivery",
+   "label": "\ud83c\udfab Delivery",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -122,7 +139,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "📈 Reports",
+   "label": "\ud83d\udcc8 Reports",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -164,7 +181,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "💰 Finance",
+   "label": "\ud83d\udcb0 Finance",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -183,7 +200,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "📋 Module operations",
+   "label": "\ud83d\udccb Module operations",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -232,7 +249,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "📈 Module reports · 1",
+   "label": "\ud83d\udcc8 Module reports \u00b7 1",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -307,7 +324,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "📈 Module reports · 2",
+   "label": "\ud83d\udcc8 Module reports \u00b7 2",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -378,276 +395,58 @@
    "onboard": 0,
    "report_ref_doctype": "Service Timesheet",
    "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "💳 ERP masters · 1",
-   "link_count": 0,
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Card Break"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Customer",
-   "link_count": 0,
-   "link_to": "Customer",
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Supplier",
-   "link_count": 0,
-   "link_to": "Supplier",
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Item",
-   "link_count": 0,
-   "link_to": "Item",
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Sales Invoice",
-   "link_count": 0,
-   "link_to": "Sales Invoice",
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Purchase Invoice",
-   "link_count": 0,
-   "link_to": "Purchase Invoice",
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Payment Entry",
-   "link_count": 0,
-   "link_to": "Payment Entry",
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "GL Account",
-   "link_count": 0,
-   "link_to": "GL Account",
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Cost Center",
-   "link_count": 0,
-   "link_to": "Cost Center",
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "💳 ERP masters · 2",
-   "link_count": 0,
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Card Break"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Company",
-   "link_count": 0,
-   "link_to": "Company",
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Branch",
-   "link_count": 0,
-   "link_to": "Branch",
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Account Mapping Profile",
-   "link_count": 0,
-   "link_to": "Account Mapping Profile",
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Account Mapping Template",
-   "link_count": 0,
-   "link_to": "Account Mapping Template",
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Bank Account",
-   "link_count": 0,
-   "link_to": "Bank Account",
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Bank Reconciliation",
-   "link_count": 0,
-   "link_to": "Bank Reconciliation",
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Bank Statement Import",
-   "link_count": 0,
-   "link_to": "Bank Statement Import",
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "📈 ERP reports · 1",
-   "link_count": 0,
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Card Break"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 1,
-   "label": "General Ledger",
-   "link_count": 0,
-   "link_to": "General Ledger",
-   "link_type": "Report",
-   "onboard": 0,
-   "report_ref_doctype": "Journal Entry",
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 1,
-   "label": "Trial Balance",
-   "link_count": 0,
-   "link_to": "Trial Balance",
-   "link_type": "Report",
-   "onboard": 0,
-   "report_ref_doctype": "Journal Entry",
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 1,
-   "label": "Sales Register",
-   "link_count": 0,
-   "link_to": "Sales Register",
-   "link_type": "Report",
-   "onboard": 0,
-   "report_ref_doctype": "Sales Invoice",
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 1,
-   "label": "Purchase Register",
-   "link_count": 0,
-   "link_to": "Purchase Register",
-   "link_type": "Report",
-   "onboard": 0,
-   "report_ref_doctype": "Purchase Invoice",
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 1,
-   "label": "Profit and Loss",
-   "link_count": 0,
-   "link_to": "Profit and Loss Statement",
-   "link_type": "Report",
-   "onboard": 0,
-   "report_ref_doctype": "Journal Entry",
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 1,
-   "label": "Balance Sheet",
-   "link_count": 0,
-   "link_to": "Balance Sheet",
-   "link_type": "Report",
-   "onboard": 0,
-   "report_ref_doctype": "Journal Entry",
-   "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "📈 ERP reports · 2",
-   "link_count": 0,
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Card Break"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 1,
-   "label": "Governance Overview",
-   "link_count": 0,
-   "link_to": "Governance Overview",
-   "link_type": "Report",
-   "onboard": 0,
-   "report_ref_doctype": "Vehicle Finance Policy Version",
-   "type": "Link"
   }
  ],
- "modified": "2026-12-05 20:34:03.570898",
+ "modified": "2026-12-07 22:32:41.809110",
  "modified_by": "Administrator",
  "module": "Omnexa Services",
  "name": "Services",
- "number_cards": [],
+ "number_cards": [
+  {
+   "label": "Open tickets",
+   "number_card_name": "Open tickets"
+  },
+  {
+   "label": "Tickets in progress",
+   "number_card_name": "Tickets in progress"
+  },
+  {
+   "label": "Service timesheets",
+   "number_card_name": "Service timesheets"
+  },
+  {
+   "label": "Service invoices",
+   "number_card_name": "Service invoices"
+  },
+  {
+   "label": "Service contracts",
+   "number_card_name": "Service contracts"
+  },
+  {
+   "label": "Revenue schedules",
+   "number_card_name": "Revenue schedules"
+  },
+  {
+   "label": "Service Definition",
+   "number_card_name": "Service Definition"
+  },
+  {
+   "label": "Service Escalation Rule",
+   "number_card_name": "Service Escalation Rule"
+  },
+  {
+   "label": "Service Resource",
+   "number_card_name": "Service Resource"
+  },
+  {
+   "label": "Service Skill",
+   "number_card_name": "Service Skill"
+  },
+  {
+   "label": "Service SLA Policy",
+   "number_card_name": "Service SLA Policy"
+  }
+ ],
  "owner": "Administrator",
  "parent_page": "",
  "public": 1,
@@ -748,111 +547,6 @@
   },
   {
    "color": "Cyan",
-   "doc_view": "List",
-   "label": "Customer",
-   "link_to": "Customer",
-   "type": "DocType"
-  },
-  {
-   "color": "Purple",
-   "doc_view": "List",
-   "label": "Supplier",
-   "link_to": "Supplier",
-   "type": "DocType"
-  },
-  {
-   "color": "Teal",
-   "doc_view": "List",
-   "label": "Item",
-   "link_to": "Item",
-   "type": "DocType"
-  },
-  {
-   "color": "Pink",
-   "doc_view": "List",
-   "label": "Sales Invoice",
-   "link_to": "Sales Invoice",
-   "type": "DocType"
-  },
-  {
-   "color": "Yellow",
-   "doc_view": "List",
-   "label": "Purchase Invoice",
-   "link_to": "Purchase Invoice",
-   "type": "DocType"
-  },
-  {
-   "color": "Blue",
-   "doc_view": "List",
-   "label": "Payment Entry",
-   "link_to": "Payment Entry",
-   "type": "DocType"
-  },
-  {
-   "color": "Green",
-   "doc_view": "List",
-   "label": "GL Account",
-   "link_to": "GL Account",
-   "type": "DocType"
-  },
-  {
-   "color": "Orange",
-   "doc_view": "List",
-   "label": "Cost Center",
-   "link_to": "Cost Center",
-   "type": "DocType"
-  },
-  {
-   "color": "Red",
-   "doc_view": "List",
-   "label": "Company",
-   "link_to": "Company",
-   "type": "DocType"
-  },
-  {
-   "color": "Cyan",
-   "doc_view": "List",
-   "label": "Branch",
-   "link_to": "Branch",
-   "type": "DocType"
-  },
-  {
-   "color": "Purple",
-   "doc_view": "List",
-   "label": "Account Mapping Profile",
-   "link_to": "Account Mapping Profile",
-   "type": "DocType"
-  },
-  {
-   "color": "Teal",
-   "doc_view": "List",
-   "label": "Account Mapping Template",
-   "link_to": "Account Mapping Template",
-   "type": "DocType"
-  },
-  {
-   "color": "Pink",
-   "doc_view": "List",
-   "label": "Bank Account",
-   "link_to": "Bank Account",
-   "type": "DocType"
-  },
-  {
-   "color": "Yellow",
-   "doc_view": "List",
-   "label": "Bank Reconciliation",
-   "link_to": "Bank Reconciliation",
-   "type": "DocType"
-  },
-  {
-   "color": "Blue",
-   "doc_view": "List",
-   "label": "Bank Statement Import",
-   "link_to": "Bank Statement Import",
-   "type": "DocType"
-  },
-  {
-   "color": "Green",
    "doc_view": "",
    "label": "SLA Compliance",
    "link_to": "SLA Compliance",
@@ -860,7 +554,7 @@
    "type": "Report"
   },
   {
-   "color": "Orange",
+   "color": "Purple",
    "doc_view": "",
    "label": "Ticket Backlog",
    "link_to": "Ticket Backlog",
@@ -868,7 +562,7 @@
    "type": "Report"
   },
   {
-   "color": "Red",
+   "color": "Teal",
    "doc_view": "",
    "label": "Revenue Summary",
    "link_to": "Service Revenue Summary",
@@ -876,7 +570,7 @@
    "type": "Report"
   },
   {
-   "color": "Cyan",
+   "color": "Pink",
    "doc_view": "",
    "label": "Service Contract Register",
    "link_to": "Service Contract Register",
@@ -884,7 +578,7 @@
    "type": "Report"
   },
   {
-   "color": "Purple",
+   "color": "Yellow",
    "doc_view": "",
    "label": "Service CSAT Summary",
    "link_to": "Service CSAT Summary",
@@ -892,7 +586,7 @@
    "type": "Report"
   },
   {
-   "color": "Teal",
+   "color": "Blue",
    "doc_view": "",
    "label": "Service Definition Register",
    "link_to": "Service Definition Register",
@@ -900,7 +594,7 @@
    "type": "Report"
   },
   {
-   "color": "Pink",
+   "color": "Green",
    "doc_view": "",
    "label": "Service Escalation Rule Register",
    "link_to": "Service Escalation Rule Register",
@@ -908,7 +602,7 @@
    "type": "Report"
   },
   {
-   "color": "Yellow",
+   "color": "Orange",
    "doc_view": "",
    "label": "Service Invoice Register",
    "link_to": "Service Invoice Register",
@@ -916,7 +610,7 @@
    "type": "Report"
   },
   {
-   "color": "Blue",
+   "color": "Red",
    "doc_view": "",
    "label": "Service Resource Register",
    "link_to": "Service Resource Register",
@@ -924,7 +618,7 @@
    "type": "Report"
   },
   {
-   "color": "Green",
+   "color": "Cyan",
    "doc_view": "",
    "label": "Service Revenue Schedule Register",
    "link_to": "Service Revenue Schedule Register",
@@ -932,7 +626,7 @@
    "type": "Report"
   },
   {
-   "color": "Orange",
+   "color": "Purple",
    "doc_view": "",
    "label": "Service Skill Register",
    "link_to": "Service Skill Register",
@@ -940,7 +634,7 @@
    "type": "Report"
   },
   {
-   "color": "Red",
+   "color": "Teal",
    "doc_view": "",
    "label": "Service SLA Policy Register",
    "link_to": "Service SLA Policy Register",
@@ -948,7 +642,7 @@
    "type": "Report"
   },
   {
-   "color": "Cyan",
+   "color": "Pink",
    "doc_view": "",
    "label": "Service Ticket Register",
    "link_to": "Service Ticket Register",
@@ -956,7 +650,7 @@
    "type": "Report"
   },
   {
-   "color": "Purple",
+   "color": "Yellow",
    "doc_view": "",
    "label": "Service Timesheet Hours Summary",
    "link_to": "Service Timesheet Hours Summary",
@@ -964,67 +658,11 @@
    "type": "Report"
   },
   {
-   "color": "Teal",
+   "color": "Blue",
    "doc_view": "",
    "label": "Service Timesheet Register",
    "link_to": "Service Timesheet Register",
    "report_ref_doctype": "Service Timesheet",
-   "type": "Report"
-  },
-  {
-   "color": "Pink",
-   "doc_view": "",
-   "label": "General Ledger",
-   "link_to": "General Ledger",
-   "report_ref_doctype": "Journal Entry",
-   "type": "Report"
-  },
-  {
-   "color": "Yellow",
-   "doc_view": "",
-   "label": "Trial Balance",
-   "link_to": "Trial Balance",
-   "report_ref_doctype": "Journal Entry",
-   "type": "Report"
-  },
-  {
-   "color": "Blue",
-   "doc_view": "",
-   "label": "Sales Register",
-   "link_to": "Sales Register",
-   "report_ref_doctype": "Sales Invoice",
-   "type": "Report"
-  },
-  {
-   "color": "Green",
-   "doc_view": "",
-   "label": "Purchase Register",
-   "link_to": "Purchase Register",
-   "report_ref_doctype": "Purchase Invoice",
-   "type": "Report"
-  },
-  {
-   "color": "Orange",
-   "doc_view": "",
-   "label": "Profit and Loss",
-   "link_to": "Profit and Loss Statement",
-   "report_ref_doctype": "Journal Entry",
-   "type": "Report"
-  },
-  {
-   "color": "Red",
-   "doc_view": "",
-   "label": "Balance Sheet",
-   "link_to": "Balance Sheet",
-   "report_ref_doctype": "Journal Entry",
-   "type": "Report"
-  },
-  {
-   "color": "Cyan",
-   "doc_view": "",
-   "label": "Governance Overview",
-   "link_to": "Governance Overview",
-   "report_ref_doctype": "Vehicle Finance Policy Version",
    "type": "Report"
   }
  ],
