@@ -16,6 +16,22 @@
    "width": "180px"
   },
   {
+   "fieldname": "activity",
+   "fieldtype": "Link",
+   "label": "Activity",
+   "options": "Activity",
+   "reqd": 0,
+   "width": "180px"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "label": "Branch",
+   "options": "Branch",
+   "reqd": 0,
+   "width": "180px"
+  },
+  {
    "fieldname": "from_date",
    "fieldtype": "Date",
    "label": "From Date",
@@ -33,7 +49,7 @@
  "idx": 0,
  "is_standard": "Yes",
  "letter_head": null,
- "modified": "2026-04-18 22:22:10.379173",
+ "modified": "2026-12-08 00:00:00.000000",
  "modified_by": "Administrator",
  "module": "Omnexa Services",
  "name": "SLA Compliance",

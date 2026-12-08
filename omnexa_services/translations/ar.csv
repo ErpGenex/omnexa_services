@@ -4,13 +4,14 @@ Accounts Receivable,الذمم المدينة
 Actions,إجراءات
 Active,نشط
 Activities,أنشطة
+Activity,النشاط
 Activity Date,تاريخ النشاط
 Activity Date-Time,النشاط التاريخ الوقت
 Activity Reference,النشاط المرجع
 Activity Type,نوع النشاط
 Admin,المسؤول
 Administrator,المسؤول
-Advanced,Advanced
+Advanced,متقدم
 Agriculture,الزراعة
 AI & Intelligence,الذكاء الاصطناعي والتحليلات
 All,الكل
@@ -20,24 +21,24 @@ ALM,إدارة الأصول والخصوم
 Amount,المبلغ
 Analytics Dashboard,لوحة التحليلات
 API,واجهة API
-Apply Only When SLA Breached,Apply Only When SLA Breached
+Apply Only When SLA Breached,تطبيق فقط عند اتفاقية مستوى الخدمة Breached
 APPROVED,معتمد
 Asset Insurance,تأمين الأصول
 Assign To (User),تعيين إلى (مستخدم)
 Assigned,مُسند
 Assigned To,مُسند إلى
-Assigned To is mandatory before resolving/closing a ticket.,Assigned To is mandatory before resolving/closing a ticket.
-Assigned To is mandatory when ticket is assigned or in progress.,Assigned To is mandatory when ticket is assigned or in progress.
+Assigned To is mandatory before resolving/closing a ticket.,معيّن إلى هو إلزامي قبل resolving/إغلاق تذكرة.
+Assigned To is mandatory when ticket is assigned or in progress.,معيّن إلى هو إلزامي عند تذكرة هو معيّن أو في تقدم.
 Assigned To Me,المُسند إليّ
-At least one timesheet entry is required.,At least one timesheet entry is required.
+At least one timesheet entry is required.,في أقل واحد timesheet قيد مطلوب
 Attachments,المرفقات
 Audit,التدقيق
 Auto Assign,آلي تعيين
-Auto Bill,Auto Bill
-Avg CSAT,Avg CSAT
+Auto Bill,آلي فاتورة
+Avg CSAT,Avg رضا العملاء
 Balance Sheet,الميزانية العمومية
 Bank Unmatched Statement Lines,بنود كشف بنك غير مطابقة
-Beginner,Beginner
+Beginner,مبتدئ
 Billed,Billed
 Billing,الفوترة
 Billing & collections,الفوترة والتحصيل
@@ -47,7 +48,7 @@ Billing Rate,الفوترة السعر
 Bookings & registration,الحجوزات والتسجيل
 BOQ,جدول الكميات
 Branch,الفرع
-Branch belongs to another company.,Branch belongs to another company.
+Branch belongs to another company.,الفرع ينتمي إلى آخر الشركة.
 Breached,Breached
 Budget & cost control,الميزانية وضبط التكلفة
 Buy,المشتريات
@@ -82,7 +83,7 @@ Construction & Engineering,المقاولات والهندسة
 Consumer Finance,التمويل الاستهلاكي
 Contract,عقد
 Contract Owner,عقد المالك
-Contract Start Date is mandatory.,Contract Start Date is mandatory.
+Contract Start Date is mandatory.,عقد بدء التاريخ هو إلزامي.
 Contractor,مقاول
 Core ERP,ERP الأساسي
 Cost Center,مركز التكلفة
@@ -104,9 +105,9 @@ Custom Documents,المستندات المخصصة
 Customer,العميل
 Customer Portal,العميل بوابة
 Customer Profile,العميل الملف الشخصي
-Customer Profile is mandatory.,Customer Profile is mandatory.
+Customer Profile is mandatory.,العميل الملف الشخصي هو إلزامي.
 Customer Profile is missing Linked Accounting Customer.,العميل الملف الشخصي هو مفقود مرتبط المحاسبة العميل.
-Customer Satisfaction (CSAT),Customer Satisfaction (CSAT)
+Customer Satisfaction (CSAT),العميل رضا (رضا العملاء)
 Dashboard,لوحة معلومات
 Default Rate,السعر الافتراضي
 Default Skill,افتراضي مهارة
@@ -140,7 +141,7 @@ Erpgenex Realestate Sales,التسويق العقاري
 ERPGENEX — Core ERP,ERPGENEX — ERP الأساسي
 ERPGENEX — Dashboard,ERPGENEX — لوحة المعلومات
 Escalated,Escalated
-Escalation Role,Escalation Role
+Escalation Role,تصعيد الدور
 Escalation Rule,قاعدة تصعيد الإيجار
 Event,حدث
 Executive Dashboard,لوحة المدير التنفيذية
@@ -161,7 +162,7 @@ Finance Group,المجموعة المالية
 Finance SoD Blocks,حظر فصل المهام (SoD)
 Finance Workcenter,مركز عمل المالية
 First Response On,أول استجابة في
-First Response On is mandatory before resolving/closing a ticket.,First Response On is mandatory before resolving/closing a ticket.
+First Response On is mandatory before resolving/closing a ticket.,أول استجابة في هو إلزامي قبل resolving/إغلاق تذكرة.
 Fixed Assets,الأصول الثابتة
 Fixed Price,ثابت السعر
 Form,نموذج
@@ -186,7 +187,7 @@ Help,مساعدة
 High,مرتفع
 Home,الرئيسية
 Hours,ساعات
-Hours Spent,Hours Spent
+Hours Spent,الساعات Spent
 HR,الموارد البشرية
 Hybrid,Hybrid
 IFRS 16 Liability,التزام الإيجار IFRS 16
@@ -228,13 +229,13 @@ Maintenance — service requests,الصيانة — طلبات الخدمة
 Management Agreement,اتفاقية إدارة
 Manual,يدوي
 Manufacturing,التصنيع
-Max Open Tickets,Max Open Tickets
+Max Open Tickets,الحد الأقصى فتح التذاكر
 Medium,متوسط
 Meeting,اجتماع
 Menu,القائمة
 Milestone,معلم
 Milestone Reference,معلم المرجع
-Milestones,Milestones
+Milestones,المراحل الرئيسية
 Monthly,شهري
 Mortgage Finance,التمويل العقاري
 My work,عملي
@@ -252,8 +253,8 @@ Omnexa Purchase Settings,إعدادات مشتريات Omnexa
 Omnexa Sales Settings,إعدادات مبيعات Omnexa
 Omnexa Settings,إعدادات Omnexa
 Omnexa Stock Settings,إعدادات مخزون Omnexa
-One-time,One-time
-One-time Service,One-time Service
+One-time,واحد وقت
+One-time Service,واحد وقت خدمة
 Onsite,Onsite
 Open,مفتوح
 Open Executive Dashboard,لوحة فتح تنفيذي
@@ -268,10 +269,11 @@ Overdue,متأخر
 Overview,نظرة عامة
 Owner reporting & trust accounting,تقارير الملاك والحسابات الائتمانية
 Owner Statement,كشف حساب المالك
+Owning business activity (org scope).,Owning أعمال نشاط (منظمة نطاق).
 Page,صفحة
 Payment Entry,سند قبض/صرف
 Payment Plan Item,بند خطة السداد
-Penalty %,Penalty %
+Penalty %,غرامة %
 PENDING,قيد الانتظار
 Pending,قيد الانتظار
 PENDING_APPROVAL,قيد الموافقة
@@ -307,7 +309,7 @@ Priority Level,الأولوية مستوى
 Profile,الملف الشخصي
 Profit and Loss,الأرباح والخسائر
 Project EV,القيمة المكتسبة للمشروع
-Project-based Service,Project-based Service
+Project-based Service,مشروع based خدمة
 Projects & Services,المشاريع والخدمات
 Projects PM,إدارة المشاريع
 Property,عقار
@@ -317,7 +319,7 @@ Property Sales Lead,عميل مبيعات عقارية
 Purchase Invoice,فاتورة شراء
 Purchase Register,سجل المشتريات
 Quarterly,ربع سنوي
-Rated tickets,Rated tickets
+Rated tickets,Rated التذاكر
 RE BOQ,جدول كميات التطوير
 RE Development,التطوير العقاري
 RE Handover Package,حزمة التسليم
@@ -331,7 +333,7 @@ RE Unit Inventory Overview,نظرة عامة على مخزون الوحدات
 Real Estate,العقارات
 Recognition Method (IFRS 15),تقدير طريقة (IFRS 15)
 Recognized,Recognized
-Recurring Service (Subscription),Recurring Service (Subscription)
+Recurring Service (Subscription),متكرر خدمة (الاشتراك)
 Refresh,تحديث
 REJECTED,مرفوض
 Reload,إعادة تحميل
@@ -381,11 +383,11 @@ Service,خدمة
 Service Contract,خدمة عقد
 Service Contract Milestone,خدمة عقد معلم
 Service Contract Register,سجل خدمة عقد
-Service CSAT Summary,Service CSAT Summary
+Service CSAT Summary,ملخص خدمة رضا العملاء
 Service Definition,خدمة تعريف
 Service Definition Register,سجل خدمة تعريف
-Service Escalation Rule,Service Escalation Rule
-Service Escalation Rule Register,Service Escalation Rule Register
+Service Escalation Rule,خدمة تصعيد قاعدة
+Service Escalation Rule Register,سجل خدمة تصعيد قاعدة
 Service Invoice,خدمة الفاتورة
 Service Invoice Register,سجل خدمة الفاتورة
 Service Manager,خدمة مدير
@@ -401,12 +403,12 @@ Service Skill,خدمة مهارة
 Service Skill Register,سجل خدمة مهارة
 Service SLA Policy,خدمة SLA سياسة
 Service SLA Policy Register,سجل خدمة SLA سياسة
-Service Ticket,Service Ticket
-Service Ticket Activity,Service Ticket Activity
-Service Ticket Register,Service Ticket Register
+Service Ticket,تذكرة خدمة
+Service Ticket Activity,خدمة تذكرة النشاط
+Service Ticket Register,سجل تذكرة خدمة
 Service Timesheet,Service Timesheet
 Service Timesheet Entry,Service Timesheet Entry
-Service Timesheet Hours Summary,Service Timesheet Hours Summary
+Service Timesheet Hours Summary,ملخص خدمة Timesheet الساعات
 Service Timesheet Register,Service Timesheet Register
 Service Type,نوع الخدمة
 Services,الخدمات
@@ -420,14 +422,14 @@ Skill Code,رمز مهارة
 Skill Level,مهارة مستوى
 Skill Name,اسم مهارة
 Skills,مهارات
-SLA Breach Risk %,SLA Breach Risk %
-SLA Breached,SLA Breached
+SLA Breach Risk %,اتفاقية مستوى الخدمة خرق مخاطر %
+SLA Breached,اتفاقية مستوى الخدمة Breached
 SLA Compliance,SLA امتثال
 SLA Policy,SLA سياسة
-SLA Policy is mandatory.,SLA Policy is mandatory.
-SLA Resolution Due,SLA Resolution Due
+SLA Policy is mandatory.,اتفاقية مستوى الخدمة سياسة هو إلزامي.
+SLA Resolution Due,اتفاقية مستوى الخدمة Resolution مستحق
 SLA Response Due,SLA استجابة مستحق
-SLA-based Pricing,SLA-based Pricing
+SLA-based Pricing,اتفاقية مستوى الخدمة based الأسعار
 SME Microfinance,التمويل متناهي الصغر
 SME Retail Finance,تمويل المنشآت والتجزئة
 Start Date,تاريخ البدء
@@ -446,10 +448,10 @@ Technician,فني
 Tenant (Customer),المستأجر (العميل)
 This Month,هذا الشهر
 This Week,هذا الأسبوع
-Ticket Backlog,Ticket Backlog
-Ticket Owner,Ticket Owner
-Ticket-based Service,Ticket-based Service
-Tickets,Tickets
+Ticket Backlog,تذكرة متراكم
+Ticket Owner,تذكرة المالك
+Ticket-based Service,تذكرة based خدمة
+Tickets,التذاكر
 Tiered Pricing,Tiered Pricing
 Time & Material,الوقت و مادة
 Timesheet Owner,Timesheet Owner
@@ -461,7 +463,7 @@ Total,الإجمالي
 Total Amount,المبلغ الإجمالي
 Total Hours,الإجمالي ساعات
 Total hours,الإجمالي ساعات
-Total hours must be greater than zero.,Total hours must be greater than zero.
+Total hours must be greater than zero.,يجب أن الإجمالي الساعات يكون أكبر من من صفر.
 Tourism,السياحة
 Trading,التجارة
 Trading & Manufacturing,التجارة والتصنيع
