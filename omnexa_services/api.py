@@ -27,6 +27,7 @@ def create_ticket(
 	service_contract: str | None = None,
 	service_definition: str | None = None,
 ):
+	frappe.has_permission("Service Ticket", "create", throw=True)
 	if not customer_profile:
 		frappe.throw("customer_profile is required")
 	doc = frappe.new_doc("Service Ticket")
